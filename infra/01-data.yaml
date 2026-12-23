@@ -195,7 +195,10 @@ Resources:
     Properties:
       DBInstanceIdentifier: !Sub ${Project}-db
       Engine: postgres
-      EngineVersion: "17.6"
+      # Major version only: RDS picks its current 17.x, and minor upgrades are
+      # automatic below. cfn-lint reports the old pin, 17.6, as deprecated and
+      # no longer usable for a new instance.
+      EngineVersion: "17"
       DBInstanceClass: !Ref DbInstanceClass
       AllocatedStorage: !Ref DbAllocatedStorage
       StorageType: gp3
