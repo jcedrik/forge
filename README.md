@@ -33,7 +33,7 @@ flowchart TB
     CW --> TA[detect/triage_adapter.py] --> TR[triage<br/>incidents scored 0-100, ATT&CK chain, KQL for Sentinel]
 ```
 
-**90-second video of the three gates refusing:** _link goes here after recording `make demo`_
+**See the three demos run:** step 7 of a green [CI run](https://github.com/jcedrik/forge/actions/workflows/ci.yaml), or `make demo` on your machine.
 
 ## The three failure demos
 
