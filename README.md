@@ -33,7 +33,7 @@ flowchart TB
     CW --> TA[detect/triage_adapter.py] --> TR[triage<br/>incidents scored 0-100, ATT&CK chain, KQL for Sentinel]
 ```
 
-**See the three gates refuse:** step 7 of any [CI run](https://github.com/jcedrik/forge/actions/workflows/ci.yaml), or `make demo` on your machine.
+**See the three demos run:** step 7 of a green [CI run](https://github.com/jcedrik/forge/actions/workflows/ci.yaml), or `make demo` on your machine.
 
 ## The three failure demos
 
